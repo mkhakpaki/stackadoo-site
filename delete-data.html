@@ -3,13 +3,14 @@
   Keep in step with privacy.html (retention, rights). Analytics retention: 14 months (owner, 20 Nov 2026). Voice: I / me / my.
   This is also the link for Google Play's Data safety "request that data be deleted" answer.
   Planned iOS deletion steps (Game Center, iCloud) are in _work/legal/planned-sections.md.
+  The leaderboard section (30 Nov 2026) matches the game repo's leaderboard deletion script.
 -->
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Delete your data | Stackadoo</title>
-  <meta name="description" content="How to delete Stackadoo data: on your phone, ad data, analytics and crash data, and purchase records.">
+  <meta name="description" content="How to delete Stackadoo data: on your phone, the leaderboard, ad data, analytics and crash data, and purchase records.">
   <meta name="theme-color" content="#6fbfff">
   <link rel="canonical" href="https://mkhakpaki.github.io/stackadoo-site/delete-data.html">
   <link rel="icon" href="favicon.ico" sizes="48x48">
@@ -19,7 +20,7 @@
   <meta property="og:site_name" content="Stackadoo">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Delete your data | Stackadoo">
-  <meta property="og:description" content="How to delete Stackadoo data: on your phone, ad data, analytics and crash data, and purchase records.">
+  <meta property="og:description" content="How to delete Stackadoo data: on your phone, the leaderboard, ad data, analytics and crash data, and purchase records.">
   <meta property="og:url" content="https://mkhakpaki.github.io/stackadoo-site/delete-data.html">
   <meta property="og:image" content="https://mkhakpaki.github.io/stackadoo-site/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -27,7 +28,7 @@
   <meta property="og:image:alt" content="The Stackadoo app icon and logo on a sky-blue background, with the line Build it tall. Watch it wobble.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Delete your data | Stackadoo">
-  <meta name="twitter:description" content="How to delete Stackadoo data: on your phone, ad data, analytics and crash data, and purchase records.">
+  <meta name="twitter:description" content="How to delete Stackadoo data: on your phone, the leaderboard, ad data, analytics and crash data, and purchase records.">
   <meta name="twitter:image" content="https://mkhakpaki.github.io/stackadoo-site/og-image.png">
   <meta name="twitter:image:alt" content="The Stackadoo app icon and logo on a sky-blue background, with the line Build it tall. Watch it wobble.">
   <link rel="preload" href="fonts/Baloo2-ExtraBold.woff" as="font" type="font/woff" crossorigin>
@@ -55,7 +56,7 @@
       <h1>Delete your data</h1>
       <p class="lede">Where your Stackadoo data lives, and how to delete each part. This page is honest about what I can and cannot find.</p>
 
-      <div class="callout"><p><strong>To ask for deletion of any Stackadoo data:</strong> e-mail <a href="mailto:mkhakpaki.ksas@gmail.com">mkhakpaki.ksas@gmail.com</a> (Stackadoo, by Mohammad Khakpaki) with the subject "Delete my Stackadoo data". Include your <strong>Support ID</strong> (<strong>Settings &#9656; Help &amp; legal &#9656; Support ID</strong>; tap it to copy). Say which of the parts below you mean. If you have bought something, you can also include your store order or transaction number. I answer within one month. What can and cannot be found is explained below.</p></div>
+      <div class="callout"><p><strong>To ask for deletion of any Stackadoo data:</strong> e-mail <a href="mailto:mkhakpaki.ksas@gmail.com">mkhakpaki.ksas@gmail.com</a> (Stackadoo, by Mohammad Khakpaki) with the subject "Delete my Stackadoo data". Include your <strong>Support ID</strong> (<strong>Settings &#9656; Help &amp; legal &#9656; Support ID</strong>; tap it to copy). Say which of the parts below you mean. If you have bought something, you can also include your store order or transaction number. I answer within one month. What can and cannot be found is explained below. For the game's leaderboard, follow the order under <a href="#leaderboard">The game's leaderboard</a> so the deletion holds.</p></div>
 
       <nav class="toc-wrap" aria-label="Contents">
         <details class="toc">
@@ -63,6 +64,7 @@
           <ol>
             <li><a href="#phone">On your phone</a></li>
             <li><a href="#support-id">What your Support ID reaches</a></li>
+            <li><a href="#leaderboard">The game's leaderboard</a></li>
             <li><a href="#ads">Ads</a></li>
             <li><a href="#analytics">Analytics and crash data</a></li>
             <li><a href="#play-games">Google Play Games</a></li>
@@ -76,7 +78,7 @@
 
       <section aria-labelledby="phone">
         <h2 id="phone">On your phone</h2>
-        <p>Your progress, coins, power-ups, skins, settings and purchase records are stored on your phone only. To delete them, <strong>delete the game</strong>. On Android you can instead go to <strong>Settings &#9656; Apps &#9656; Stackadoo &#9656; Storage</strong> and tap <strong>Clear data</strong>.</p>
+        <p>Your progress, coins, power-ups, skins, settings and purchase records are stored on your phone only. To delete them, <strong>delete the game</strong>. On Android you can instead go to <strong>Settings &#9656; Apps &#9656; Stackadoo &#9656; Storage</strong> and tap <strong>Clear data</strong>. Either way, this also deletes the phone's copies of the leaderboard and any scores not yet sent.</p>
         <p>If your phone backs up app data (Android backup, iCloud), a reinstall may restore it. Delete the backup in your phone's settings if you want it gone. Deleting the game does not delete a Play Games cloud save (see below) or your purchases from the store. After reinstalling, <strong>Restore</strong> can bring back the No Ads Pass, but not used coins or power-ups.</p>
       </section>
 
@@ -85,12 +87,39 @@
         <p>The Support ID is a random code the game makes on your phone (see the <a href="privacy.html#support-id">Privacy Policy</a>). Send it to me and I will delete what is linked to it:</p>
         <ul>
           <li>your <strong>Adapty</strong> profile;</li>
+          <li>your data on the <strong>game's leaderboard</strong>: your leaderboard account, your name, picture link and scores, your list entries and your private record (see <a href="#leaderboard">The game's leaderboard</a>);</li>
           <li>your <strong>Firebase Analytics</strong> data, using Google's User Deletion API;</li>
           <li>the <strong>Crashlytics</strong> reports linked to it, where Firebase's tools let me (they are deleted automatically after 90 days in any case);</li>
           <li>the <strong>e-mails</strong> you sent me that carry it.</li>
         </ul>
-        <p><strong>The code does not reach</strong> Google's own ad data, Google Signals data linked to your Google account, or anything sent before the game had a Support ID, or while analytics consent was not granted (no Support ID is attached to analytics then). For those, use the steps below and Google's own controls.</p>
+        <p><strong>The code does not reach:</strong></p>
+        <ul>
+          <li>Google's own ad data, or Google Signals data linked to your Google account;</li>
+          <li>scores held by Google Play Games;</li>
+          <li>a leaderboard entry from another install that was not linked to Play Games (see <a href="#leaderboard">The game's leaderboard</a>);</li>
+          <li>anything sent before the game had a Support ID, or while analytics consent was not granted (no Support ID is attached to analytics then).</li>
+        </ul>
+        <p>For those, use the steps below and Google's own controls.</p>
         <p>Some records may have to be kept where the law requires. Deleting the game and clearing its data gives you a new code, so keep your old one if you want to ask later.</p>
+      </section>
+
+      <section aria-labelledby="leaderboard">
+        <h2 id="leaderboard">The game's leaderboard</h2>
+        <p>On Android, the game's own leaderboard, once I switch it on, is kept by me in Google's Firebase (see the <a href="privacy.html#leaderboard">Privacy Policy</a>). So that the deletion holds, do it in this order:</p>
+        <ol>
+          <li>Copy your Support ID (<strong>Settings &#9656; Help &amp; legal &#9656; Support ID</strong>).</li>
+          <li><strong>Delete the game, or clear its data.</strong> Your phone holds your best height and any scores not yet sent; if the game stayed, opening it would send them and put you back on the leaderboard with a new account.</li>
+          <li>E-mail me the Support ID as above.</li>
+        </ol>
+        <p>I then delete:</p>
+        <ul>
+          <li>your leaderboard account in Firebase, including any link to Play Games;</li>
+          <li>your row (your entry on the leaderboard), with your name, picture link and scores;</li>
+          <li>your list entries on every board, past weeks and days included;</li>
+          <li>your private record of Support IDs.</li>
+        </ul>
+        <p>About an hour later I check again that nothing came back. If you install the game and play again later, you join the leaderboard again with a new account.</p>
+        <p>If you played on more than one install without Play Games, each install has its own entry, so send the Support ID of each. If you don't ask, I delete a row, with its list entries, private record and account, once it has had no new score for 24 months. Your scores on Google Play Games' own leaderboards are deleted in Play Games (see <a href="#play-games">Google Play Games</a>).</p>
       </section>
 
       <section aria-labelledby="ads">
@@ -113,8 +142,8 @@
 
       <section aria-labelledby="play-games">
         <h2 id="play-games">Google Play Games</h2>
-        <p>If you used Play Games on Android, Google holds your leaderboard scores, achievements and cloud save. I do not hold them and cannot delete them. To delete them, open the <strong>Play Games</strong> app, go to your profile and its settings, and choose <strong>Delete Play Games account &amp; data</strong>. You can also delete the data for this game alone there. See <a href="https://support.google.com/googleplay/answer/9130646" rel="external">Google's help</a>.</p>
-        <p>Deleting the game removes your save on the phone but does not delete the cloud copy. Your player ID is kept only on your phone, and goes when you delete the game or clear its data. The game has no sign-out button: sign out in the Play Games app.</p>
+        <p>If you used Play Games on Android, Google holds your Play Games leaderboard scores, achievements and cloud save. I do not hold Google's copies and cannot delete them (for the game's own leaderboard, see <a href="#leaderboard">The game's leaderboard</a>). To delete them, open the <strong>Play Games</strong> app, go to your profile and its settings, and choose <strong>Delete Play Games account &amp; data</strong>. You can also delete the data for this game alone there. See <a href="https://support.google.com/googleplay/answer/9130646" rel="external">Google's help</a>.</p>
+        <p>Deleting the game removes your save on the phone but does not delete the cloud copy. Your player ID is kept on your phone, and goes when you delete the game or clear its data. If the game linked your Play Games account to its leaderboard, Firebase also keeps that link, and I delete it with your leaderboard data. The game has no sign-out button: sign out in the Play Games app.</p>
       </section>
 
       <section aria-labelledby="notifications">

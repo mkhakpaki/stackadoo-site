@@ -2,7 +2,7 @@
 <!--
   Keep in step with privacy.html (retention, rights). Analytics retention: 14 months (owner, 20 Nov 2026). Voice: I / me / my.
   This is also the link for Google Play's Data safety "request that data be deleted" answer.
-  Planned iOS deletion steps (Game Center, iCloud) are in _work/legal/planned-sections.md.
+  Game Center and iCloud (iPhone and iPad) are in #game-center.
   The leaderboard section (30 Nov 2026) matches the game repo's leaderboard deletion script.
 -->
 <html lang="en">
@@ -68,6 +68,7 @@
             <li><a href="#ads">Ads</a></li>
             <li><a href="#analytics">Analytics and crash data</a></li>
             <li><a href="#play-games">Google Play Games</a></li>
+            <li><a href="#game-center">Game Center and iCloud</a></li>
             <li><a href="#notifications">Notifications</a></li>
             <li><a href="#purchases">Purchases at Adapty</a></li>
             <li><a href="#stores">Google Play and Apple records</a></li>
@@ -95,8 +96,8 @@
         <p><strong>The code does not reach:</strong></p>
         <ul>
           <li>Google's own ad data, or Google Signals data linked to your Google account;</li>
-          <li>scores held by Google Play Games;</li>
-          <li>a leaderboard entry from another install that was not linked to Play Games (see <a href="#leaderboard">The game's leaderboard</a>);</li>
+          <li>scores held by Google Play Games or Game Center, and your iCloud save;</li>
+          <li>a leaderboard entry from another install that was not linked to Play Games or Game Center (see <a href="#leaderboard">The game's leaderboard</a>);</li>
           <li>anything sent before the game had a Support ID, or while analytics consent was not granted (no Support ID is attached to analytics then).</li>
         </ul>
         <p>For those, use the steps below and Google's own controls.</p>
@@ -105,21 +106,21 @@
 
       <section aria-labelledby="leaderboard">
         <h2 id="leaderboard">The game's leaderboard</h2>
-        <p>On Android, the game's own leaderboard, once I switch it on, is kept by me in Google's Firebase (see the <a href="privacy.html#leaderboard">Privacy Policy</a>). So that the deletion holds, do it in this order:</p>
+        <p>On Android, and on iPhone and iPad from version 1.1.2, the game's own leaderboard, once I switch it on, is kept by me in Google's Firebase (see the <a href="privacy.html#leaderboard">Privacy Policy</a>). So that the deletion holds, do it in this order:</p>
         <ol>
           <li>Copy your Support ID (<strong>Settings &#9656; Help &amp; legal &#9656; Support ID</strong>).</li>
-          <li><strong>Delete the game, or clear its data.</strong> Your phone holds your best height and any scores not yet sent; if the game stayed, opening it would send them and put you back on the leaderboard with a new account.</li>
+          <li><strong>Delete the game, or clear its data.</strong> Your phone holds your best height and any scores not yet sent; if the game stayed, opening it would send them and put you back on the leaderboard with a new account. Deleting the game does not delete your leaderboard data on either system, and on iPhone, iOS can keep the leaderboard sign-in in the phone's keychain after the game is deleted.</li>
           <li>E-mail me the Support ID as above.</li>
         </ol>
         <p>I then delete:</p>
         <ul>
-          <li>your leaderboard account in Firebase, including any link to Play Games;</li>
+          <li>your leaderboard account in Firebase, including any link to Play Games or Game Center;</li>
           <li>your row (your entry on the leaderboard), with your name, picture link and scores;</li>
           <li>your list entries on every board, past weeks and days included;</li>
           <li>your private record of Support IDs.</li>
         </ul>
         <p>About an hour later I check again that nothing came back. If you install the game and play again later, you join the leaderboard again with a new account.</p>
-        <p>If you played on more than one install without Play Games, each install has its own entry, so send the Support ID of each. If you don't ask, I delete a row, with its list entries, private record and account, once it has had no new score or name change for 24 months. Your scores on Google Play Games' own leaderboards are deleted in Play Games (see <a href="#play-games">Google Play Games</a>).</p>
+        <p>If you played on more than one install without Play Games or Game Center, each install has its own entry, so send the Support ID of each. If you don't ask, I delete a row, with its list entries, private record and account, once it has had no new score or name change for 24 months. Your scores on Google Play Games' own leaderboards are deleted in Play Games (see <a href="#play-games">Google Play Games</a>); those on Game Center's own leaderboards are held by Apple (see <a href="#game-center">Game Center and iCloud</a>).</p>
       </section>
 
       <section aria-labelledby="ads">
@@ -144,6 +145,12 @@
         <h2 id="play-games">Google Play Games</h2>
         <p>If you used Play Games on Android, Google holds your Play Games leaderboard scores, achievements and cloud save. I do not hold Google's copies and cannot delete them (for the game's own leaderboard, see <a href="#leaderboard">The game's leaderboard</a>). To delete them, open the <strong>Play Games</strong> app, go to your profile and its settings, and choose <strong>Delete Play Games account &amp; data</strong>. You can also delete the data for this game alone there. See <a href="https://support.google.com/googleplay/answer/9130646" rel="external">Google's help</a>.</p>
         <p>Deleting the game removes your save on the phone but does not delete the cloud copy. Your player ID is kept on your phone, and goes when you delete the game or clear its data. If the game linked your Play Games account to its leaderboard, Firebase also keeps that link, and I delete it with your leaderboard data. The game has no sign-out button: sign out in the Play Games app.</p>
+      </section>
+
+      <section aria-labelledby="game-center">
+        <h2 id="game-center">Game Center and iCloud</h2>
+        <p>If you use Game Center on iPhone or iPad, Apple holds the scores and achievements the game sent to Game Center's own leaderboards and achievements and, if you were signed in, the cloud save in your own iCloud. I do not hold Apple's copies and cannot read or delete them. Apple runs Game Center and iCloud under its own terms and <a href="https://www.apple.com/legal/privacy/" rel="external">privacy policy</a>.</p>
+        <p>If the game linked your Game Center account to its leaderboard, Firebase also keeps that link to your Game Center player IDs, and I delete it with your leaderboard data (see <a href="#leaderboard">The game's leaderboard</a>). To sign out of Game Center, go to <strong>Settings &#9656; Game Center</strong> on your phone.</p>
       </section>
 
       <section aria-labelledby="notifications">
